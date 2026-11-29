@@ -1,0 +1,10 @@
+{
+  "name": "robots-txt-check",
+  "description": "Go library, CLI and container image: is a path allowed for a user agent under a robots.txt (RFC 9309 matching, wildcard and end anchor), with the rule that decided it.",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}

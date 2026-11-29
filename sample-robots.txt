@@ -1,0 +1,23 @@
+# Sample robots.txt for example.com
+User-agent: *
+Disallow: /private/
+Disallow: /search
+Allow: /private/open/
+Crawl-delay: 10
+
+User-agent: ExampleBot
+User-agent: OtherBot
+Disallow: /private/
+Allow: /private/open/
+Disallow: /*.pdf$
+Disallow: /tmp
+Allow: /tmp/
+Crawl-delay: 2
+
+User-agent: BlockedBot
+Disallow: /
+
+User-agent: OpenBot
+Disallow:
+
+Sitemap: https://example.com/sitemap.xml
